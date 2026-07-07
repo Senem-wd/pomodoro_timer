@@ -1,0 +1,137 @@
+/* ===================================
+   Pomodoro Timer — Design System
+   =================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap');
+
+/* --- CSS Variables --- */
+:root {
+  /* Primary colors (updated by JS based on mode) */
+  --color-primary: #c0392b;
+  --color-primary-light: #e74c3c;
+  --color-primary-rgb: 192, 57, 43;
+
+  /* Surfaces */
+  --surface-bg: #0d0d12;
+  --surface-card: rgba(255, 255, 255, 0.04);
+  --surface-elevated: #16161e;
+
+  /* Text */
+  --text-primary: rgba(255, 255, 255, 0.92);
+  --text-secondary: rgba(255, 255, 255, 0.6);
+  --text-muted: rgba(255, 255, 255, 0.35);
+
+  /* Tinted overlays */
+  --tint-xs:   rgba(255, 255, 255, 0.03);
+  --tint-sm:   rgba(255, 255, 255, 0.05);
+  --tint-md:   rgba(255, 255, 255, 0.06);
+  --tint-lg:   rgba(255, 255, 255, 0.08);
+  --tint-xl:   rgba(255, 255, 255, 0.12);
+
+  /* Borders */
+  --border-faint:  rgba(255, 255, 255, 0.04);
+  --border-soft:   rgba(255, 255, 255, 0.06);
+  --border-base:   rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  --border-bold:   rgba(255, 255, 255, 0.2);
+
+  /* Misc */
+  --ring-track:          rgba(255, 255, 255, 0.08);
+  --text-glow:           rgba(255, 255, 255, 0.1);
+  --scrollbar-thumb:     rgba(255, 255, 255, 0.08);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.15);
+
+  /* Misc */
+  --radius: 16px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --- Light Theme --- */
+[data-theme="light"] {
+  --surface-bg:      #f0f2f5;
+  --surface-card:    rgba(255, 255, 255, 0.75);
+  --surface-elevated: #ffffff;
+
+  --text-primary:   rgba(0, 0, 0, 0.88);
+  --text-secondary: rgba(0, 0, 0, 0.55);
+  --text-muted:     rgba(0, 0, 0, 0.38);
+
+  --tint-xs:   rgba(0, 0, 0, 0.025);
+  --tint-sm:   rgba(0, 0, 0, 0.04);
+  --tint-md:   rgba(0, 0, 0, 0.05);
+  --tint-lg:   rgba(0, 0, 0, 0.07);
+  --tint-xl:   rgba(0, 0, 0, 0.09);
+
+  --border-faint:  rgba(0, 0, 0, 0.05);
+  --border-soft:   rgba(0, 0, 0, 0.08);
+  --border-base:   rgba(0, 0, 0, 0.12);
+  --border-strong: rgba(0, 0, 0, 0.16);
+  --border-bold:   rgba(0, 0, 0, 0.22);
+
+  --ring-track:          rgba(0, 0, 0, 0.1);
+  --text-glow:           rgba(0, 0, 0, 0.04);
+  --scrollbar-thumb:     rgba(0, 0, 0, 0.1);
+  --scrollbar-thumb-hover: rgba(0, 0, 0, 0.18);
+}
+
+/* --- Reset & Base --- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--surface-bg);
+  color: var(--text-primary);
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* Selection */
+::selection {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* Remove blue highlight on mobile tap */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font-family: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}

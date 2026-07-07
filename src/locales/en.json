@@ -1,0 +1,88 @@
+{
+  "app": {
+    "title": "Pomodoro Timer"
+  },
+  "modes": {
+    "pomodoro": "Pomodoro",
+    "shortBreak": "Short Break",
+    "longBreak": "Long Break"
+  },
+  "timer": {
+    "start": "Start",
+    "pause": "Pause",
+    "reset": "Reset",
+    "skip": "Skip",
+    "session": "Session",
+    "completed": "Pomodoro completed!",
+    "breakOver": "Break is over!",
+    "focusTime": "Focus Time",
+    "breakTime": "Break Time"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "placeholder": "Add a new task...",
+    "add": "Add",
+    "empty": "No tasks yet. Add one above!",
+    "clear": "Clear completed",
+    "completed": "completed",
+    "switchTitle": "Switch Task?",
+    "switchMessage": "You are currently working on \"{current}\". Do you want to switch to \"{next}\"? Starting a new task will reset the current Pomodoro session.",
+    "switchYes": "Yes, switch",
+    "switchNo": "No, continue"
+  },
+  "settings": {
+    "title": "Settings",
+    "pomodoro": "Pomodoro Duration",
+    "shortBreak": "Short Break Duration",
+    "longBreak": "Long Break Duration",
+    "longBreakInterval": "Long break after",
+    "sessions": "sessions",
+    "minutes": "min",
+    "autoStartBreaks": "Auto-start breaks",
+    "autoStartPomodoros": "Auto-start pomodoros",
+    "sound": "Sound",
+    "notifications": "Notifications",
+    "save": "Save",
+    "cancel": "Cancel",
+    "volume": "Volume"
+  },
+  "stats": {
+    "title": "Statistics",
+    "today": "Today",
+    "thisWeek": "This Week",
+    "total": "Total",
+    "sessions": "Sessions",
+    "focusTime": "Focus Time",
+    "hours": "h",
+    "minutes": "min",
+    "dailyGoal": "Daily Goal",
+    "streak": "Streak",
+    "days": "days",
+    "noData": "No data yet. Complete your first pomodoro!"
+  },
+  "login": {
+    "welcome": "Welcome to Pomodoro",
+    "subtitle": "Stay focused, get more done. Sign in to track your productivity.",
+    "name": "Your Name",
+    "namePlaceholder": "Enter your name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "start": "Get Started",
+    "nameRequired": "Name is required",
+    "nameTooShort": "Name must be at least 2 characters",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email",
+    "feature1": "Focus Timer",
+    "feature2": "Statistics",
+    "feature3": "Task Management",
+    "logout": "Log out",
+    "greeting": "Hello"
+  },
+  "language": {
+    "de": "DE",
+    "en": "EN"
+  },
+  "theme": {
+    "toggle": "Toggle theme"
+  }
+}

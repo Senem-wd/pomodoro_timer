@@ -1,0 +1,88 @@
+{
+  "app": {
+    "title": "Pomodoro Timer"
+  },
+  "modes": {
+    "pomodoro": "Pomodoro",
+    "shortBreak": "Kurze Pause",
+    "longBreak": "Lange Pause"
+  },
+  "timer": {
+    "start": "Starten",
+    "pause": "Pause",
+    "reset": "Zurücksetzen",
+    "skip": "Überspringen",
+    "session": "Sitzung",
+    "completed": "Pomodoro abgeschlossen!",
+    "breakOver": "Pause ist vorbei!",
+    "focusTime": "Fokuszeit",
+    "breakTime": "Pausenzeit"
+  },
+  "tasks": {
+    "title": "Aufgaben",
+    "placeholder": "Neue Aufgabe hinzufügen...",
+    "add": "Hinzufügen",
+    "empty": "Noch keine Aufgaben. Füge eine hinzu!",
+    "clear": "Erledigte löschen",
+    "completed": "erledigt",
+    "switchTitle": "Aufgabe wechseln?",
+    "switchMessage": "Du arbeitest gerade an \"{current}\". Möchtest du zu \"{next}\" wechseln? Die aktuelle Pomodoro-Sitzung wird zurückgesetzt.",
+    "switchYes": "Ja, wechseln",
+    "switchNo": "Nein, weitermachen"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "pomodoro": "Pomodoro-Dauer",
+    "shortBreak": "Kurze Pause Dauer",
+    "longBreak": "Lange Pause Dauer",
+    "longBreakInterval": "Lange Pause nach",
+    "sessions": "Sitzungen",
+    "minutes": "Min",
+    "autoStartBreaks": "Pausen automatisch starten",
+    "autoStartPomodoros": "Pomodoros automatisch starten",
+    "sound": "Ton",
+    "notifications": "Benachrichtigungen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "volume": "Lautstärke"
+  },
+  "stats": {
+    "title": "Statistiken",
+    "today": "Heute",
+    "thisWeek": "Diese Woche",
+    "total": "Gesamt",
+    "sessions": "Sitzungen",
+    "focusTime": "Fokuszeit",
+    "hours": "Std",
+    "minutes": "Min",
+    "dailyGoal": "Tagesziel",
+    "streak": "Serie",
+    "days": "Tage",
+    "noData": "Noch keine Daten. Schließe dein erstes Pomodoro ab!"
+  },
+  "login": {
+    "welcome": "Willkommen bei Pomodoro",
+    "subtitle": "Bleib fokussiert, schaffe mehr. Melde dich an, um deine Produktivität zu verfolgen.",
+    "name": "Dein Name",
+    "namePlaceholder": "Namen eingeben",
+    "email": "E-Mail",
+    "emailPlaceholder": "du@beispiel.de",
+    "start": "Loslegen",
+    "nameRequired": "Name ist erforderlich",
+    "nameTooShort": "Name muss mindestens 2 Zeichen haben",
+    "emailRequired": "E-Mail ist erforderlich",
+    "emailInvalid": "Bitte gib eine gültige E-Mail ein",
+    "feature1": "Fokus-Timer",
+    "feature2": "Statistiken",
+    "feature3": "Aufgabenverwaltung",
+    "logout": "Abmelden",
+    "greeting": "Hallo"
+  },
+  "language": {
+    "de": "DE",
+    "en": "EN"
+  },
+  "theme": {
+    "toggle": "Design wechseln"
+  }
+}
